@@ -1,6 +1,5 @@
 """Reproducible public corpus loader; refuses unexpected bytes."""
 
-import hashlib
 from urllib.request import urlopen
 from .config import DATA
 
