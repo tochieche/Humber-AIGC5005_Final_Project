@@ -1,0 +1,10 @@
+85 files already formatted
+All checks passed!
+....................................................                     [100%]
+=============================== warnings summary ===============================
+app.py:57
+  /workspace/scratch/bbd1675f3acc/capstone_work/fresh_clone/app.py:57: DeprecationWarning: The 'theme' parameter in the Blocks constructor will be removed in Gradio 6.0. You will need to pass 'theme' to Blocks.launch() instead.
+    with gr.Blocks(title="Capstone Feasibility Prototype for CodeFounder AI", theme=gr.themes.Soft(primary_hue="emerald")) as demo:
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+52 passed, 1 warning in 4.56s

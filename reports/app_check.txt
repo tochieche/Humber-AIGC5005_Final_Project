@@ -1,0 +1,9 @@
+Start: GRADIO_SERVER_PORT=7868 python app.py
+HTTP 200: http://127.0.0.1:7868
+Input: Please make me a restaurant reservation for two
+Prediction: I can help reserve a table. Please confirm the date, time, party size and contact details using the reservation form.
+
+Intent: restaurant_reservation | Confidence: 0.830 | Action: booking
+Invalid input (empty): Input/model error: Message must contain 1–500 characters
+Train first: python -m chat_agent.experiment
+Gradio API checks PASS. Public Space not created.
