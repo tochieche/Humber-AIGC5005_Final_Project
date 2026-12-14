@@ -1,0 +1,34 @@
+{
+  "winner": "logistic",
+  "validation": {
+    "majority": {
+      "mean": 0.008547008547008546,
+      "std": 0.0,
+      "min": 0.008547008547008546,
+      "max": 0.008547008547008546
+    },
+    "naive_bayes": {
+      "mean": 0.8249675677184369,
+      "std": 0.0,
+      "min": 0.8249675677184369,
+      "max": 0.8249675677184369
+    },
+    "logistic": {
+      "mean": 0.9048108490628028,
+      "std": 0.0,
+      "min": 0.9048108490628028,
+      "max": 0.9048108490628028
+    },
+    "pytorch_mlp": {
+      "mean": 0.8562794520278634,
+      "std": 0.006948681891091403,
+      "min": 0.8470771223713508,
+      "max": 0.8638662686618439
+    }
+  },
+  "test_macro_f1": 0.8467893083572385,
+  "test_accuracy": 0.9110294117647059,
+  "latency": 0.0025376760000881404,
+  "version": "20261213T034745Z-a0454b39"
+}
+Fresh clone retraining: same selected family, identical macro F1, same training hash, new immutable version. PASS
