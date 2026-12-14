@@ -5,12 +5,7 @@ import os
 ROOT = Path(__file__).resolve().parents[1]
 
 SETTINGS = json.loads(
-    Path(
-        os.environ.get(
-            "CAPSTONE_CONFIG",
-            ROOT / "configs/base.json"
-        )
-    ).read_text()
+    Path(os.environ.get("CAPSTONE_CONFIG", ROOT / "configs/base.json")).read_text()
 )
 
 DATA = ROOT / SETTINGS["data_path"]

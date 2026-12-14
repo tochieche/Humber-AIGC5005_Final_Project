@@ -54,7 +54,10 @@ def confirm_draft(ref, text, consent):
         return str(e)
 
 
-with gr.Blocks(title="Capstone Feasibility Prototype for CodeFounder AI", theme=gr.themes.Soft(primary_hue="emerald")) as demo:
+with gr.Blocks(
+    title="Capstone Feasibility Prototype for CodeFounder AI",
+    theme=gr.themes.Soft(primary_hue="emerald"),
+) as demo:
     gr.Markdown(
         "# Capstone Feasibility Prototype for CodeFounder AI\nRestaurant intent routing and local customer workflows. Demo data only; nothing sent externally."
     )
