@@ -1,5 +1,5 @@
 {
-  "session": "20261213T205701Z-8c04f004",
+  "session": "20261214T024501Z-285f7993",
   "winner": "logistic",
   "seed": 42,
   "threshold": 0.4,
@@ -398,44 +398,44 @@
     }
   },
   "training_sha256": "d5018d68afd00d42ae196bdbc2f43c63125ef981bcc396c1022f9462122c40a2",
-  "raw_sha256": "36923c3705a59e08fe9c3883d8bc2dd966ef93e22cb78ac41171782a698d56e0",
-  "latency_seconds": 0.0016348999924957752,
+  "raw_sha256": "1e53b1322dac050a0a601e4ec5157d510633202de752a747dfd9d4f7cf9c1d5c",
+  "latency_seconds": 0.0016788999928394333,
   "worst_errors": [
     {
       "test_row": 747,
       "true": "oos",
       "predicted": "cancel_reservation",
-      "confidence": 0.9811217375964163
+      "confidence": 0.9811217375964165
     },
     {
       "test_row": 515,
       "true": "oos",
       "predicted": "how_busy",
-      "confidence": 0.9656651500976207
+      "confidence": 0.9656651500976208
     },
     {
       "test_row": 267,
       "true": "goodbye",
       "predicted": "thank_you",
-      "confidence": 0.9244305845360661
+      "confidence": 0.9244305845360659
     },
     {
       "test_row": 183,
       "true": "how_busy",
       "predicted": "restaurant_reservation",
-      "confidence": 0.9117607512873498
+      "confidence": 0.9117607512873496
     },
     {
       "test_row": 611,
       "true": "oos",
       "predicted": "restaurant_suggestion",
-      "confidence": 0.9112750893095801
+      "confidence": 0.9112750893095805
     },
     {
       "test_row": 668,
       "true": "oos",
       "predicted": "restaurant_suggestion",
-      "confidence": 0.8683866466988933
+      "confidence": 0.868386646698895
     },
     {
       "test_row": 435,
@@ -447,79 +447,79 @@
       "test_row": 902,
       "true": "oos",
       "predicted": "restaurant_suggestion",
-      "confidence": 0.8357964552221241
+      "confidence": 0.8357964552221264
     },
     {
       "test_row": 858,
       "true": "oos",
       "predicted": "restaurant_suggestion",
-      "confidence": 0.8302687775817569
+      "confidence": 0.8302687775817584
     },
     {
       "test_row": 564,
       "true": "oos",
       "predicted": "confirm_reservation",
-      "confidence": 0.8184984904246189
+      "confidence": 0.8184984904246194
     },
     {
       "test_row": 1249,
       "true": "oos",
       "predicted": "restaurant_reviews",
-      "confidence": 0.7384322765571036
+      "confidence": 0.7384322765571065
     },
     {
       "test_row": 916,
       "true": "oos",
       "predicted": "thank_you",
-      "confidence": 0.7360445515511049
+      "confidence": 0.7360445515511075
     },
     {
       "test_row": 712,
       "true": "oos",
       "predicted": "how_busy",
-      "confidence": 0.7316556574559162
+      "confidence": 0.7316556574559187
     },
     {
       "test_row": 224,
       "true": "accept_reservations",
       "predicted": "restaurant_reservation",
-      "confidence": 0.7306618236360023
+      "confidence": 0.7306618236360012
     },
     {
       "test_row": 250,
       "true": "goodbye",
       "predicted": "thank_you",
-      "confidence": 0.7292502453897003
+      "confidence": 0.7292502453896993
     },
     {
       "test_row": 1198,
       "true": "oos",
       "predicted": "restaurant_reviews",
-      "confidence": 0.7188045415007039
+      "confidence": 0.7188045415007066
     },
     {
       "test_row": 622,
       "true": "oos",
       "predicted": "meeting_schedule",
-      "confidence": 0.7166513771633751
+      "confidence": 0.7166513771633749
     },
     {
       "test_row": 583,
       "true": "oos",
       "predicted": "meeting_schedule",
-      "confidence": 0.7136696119557759
+      "confidence": 0.7136696119557752
     },
     {
       "test_row": 225,
       "true": "accept_reservations",
       "predicted": "restaurant_reservation",
-      "confidence": 0.6973075029582236
+      "confidence": 0.6973075029582229
     },
     {
       "test_row": 1353,
       "true": "oos",
       "predicted": "restaurant_suggestion",
-      "confidence": 0.6924586698909461
+      "confidence": 0.6924586698909493
     }
   ]
 }
