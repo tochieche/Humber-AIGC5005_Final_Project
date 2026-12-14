@@ -1,12 +1,24 @@
 from pathlib import Path
+import json
+import os
+
 ROOT = Path(__file__).resolve().parents[1]
-DATA = ROOT / 'data' / 'clinc150.json'
-MODEL = ROOT / 'models' / 'intent.joblib'
-METRICS = ROOT / 'models' / 'metrics.json'
-SEED = 42
-INTENTS = frozenset({
-    'accept_reservations', 'cancel_reservation', 'confirm_reservation',
-    'restaurant_reservation', 'restaurant_suggestion', 'restaurant_reviews',
-    'how_busy', 'schedule_meeting', 'meeting_schedule', 'greeting',
-    'goodbye', 'thank_you'
-})
+
+SETTINGS = json.loads(
+    Path(
+        os.environ.get(
+            "CAPSTONE_CONFIG",
+            ROOT / "configs/base.json"
+        )
+    ).read_text()
+)
+
+DATA = ROOT / SETTINGS["data_path"]
+REGISTRY = ROOT / SETTINGS["registry_path"]
+REPORTS = ROOT / SETTINGS["reports_path"]
+
+MODEL = ROOT / "models" / "intent.joblib"
+METRICS = ROOT / "models" / "metrics.json"
+
+SEED = SETTINGS["seed"]
+INTENTS = frozenset(SETTINGS["intents"])
