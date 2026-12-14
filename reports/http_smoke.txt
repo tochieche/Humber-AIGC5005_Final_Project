@@ -1,0 +1,7 @@
+FrontDesk_Studio HTTP assets + capabilities PASS
+  ML chat: {'intent': 'restaurant_reservation', 'confidence': 0.8296333158978242, 'action': 'booking', 'reply': 'I can help reserve a table. Please confirm the date, time, party size and contact details using the reservation form.'}
+  Reservation create/list/duplicate rejection/cancel PASS
+  Voice transcript: ml-intent
+  Email draft/consent rejection/approval PASS
+  Social caption/approval PASS
+FINAL DASHBOARD HTTP SMOKE CHECKS PASS
