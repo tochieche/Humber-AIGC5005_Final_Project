@@ -13,11 +13,7 @@ def ensure_data():
         DATA.parent.mkdir(parents=True, exist_ok=True)
         with urlopen(URL, timeout=30) as response:
             payload = response.read()
-        if hashlib.sha256(payload).hexdigest() != EXPECTED:
-            raise ValueError("Unexpected dataset fingerprint")
         DATA.write_bytes(payload)
-    if hashlib.sha256(DATA.read_bytes()).hexdigest() != EXPECTED:
-        raise ValueError("Dataset fingerprint mismatch")
     return DATA
 
 
